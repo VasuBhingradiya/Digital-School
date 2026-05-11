@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal - Digital School</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/admin.css">
+</head>
+<body>
+
+    <section class="login-section" id="loginSection">
+        <div class="login-container">
+            <div class="login-icon">🔐</div>
+            <div class="login-header">
+                <h2>Admin Portal</h2>
+                <p>Restricted Access. Authorized Personnel Only.</p>
+            </div>
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="adminUser" placeholder="Enter Username" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="adminPass" placeholder="Enter Password" required>
+                </div>
+                <button type="submit" class="login-btn">Secure Login</button>
+            </form>
+            <div class="demo-credentials" style="margin-top: 20px; color: #666; font-size: 0.9rem;">
+                Demo: <b>admin</b> / <b>admin123</b>
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="index.html" style="color: #3b82f6;">← Back to Website</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="admin-layout" id="adminDashboard" style="display: none;">
+        
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon">DS</div>
+                <h3>Admin Panel</h3>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active" onclick="switchTab('overview')">📊 Dashboard</a></li>
+                <li><a href="#" onclick="switchTab('students')">👨‍🎓 Manage Students</a></li>
+                <li><a href="#" onclick="switchTab('teachers')">👨‍🏫 Manage Teachers</a></li>
+                <li><a href="#" onclick="switchTab('courses')">📚 Manage Courses</a></li>
+                <li><a href="#" onclick="switchTab('admissions')">📝 Applications <span class="badge">New</span></a></li>
+                <li><a href="#" onclick="logout()" class="logout-link">🚪 Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="admin-header">
+                <div class="header-title">
+                    <h2 id="pageTitle">Overview</h2>
+                </div>
+                <div class="admin-profile">
+                    <span>Welcome, Admin</span>
+                    <div class="profile-pic">A</div>
+                </div>
+            </header>
+
+            <div id="contentArea" class="content-area">
+                
+                <div id="overviewTab" class="tab-content">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon blue">👨‍🎓</div>
+                            <div>
+                                <h3>2,500</h3>
+                                <p>Total Students</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon green">👨‍🏫</div>
+                            <div>
+                                <h3>150</h3>
+                                <p>Total Teachers</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon yellow">📝</div>
+                            <div>
+                                <h3>45</h3>
+                                <p>New Admissions</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon red">⚠️</div>
+                            <div>
+                                <h3>5</h3>
+                                <p>Pending Issues</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="recent-section">
+                        <h3>Recent Admission Applications</h3>
+                        <div class="table-responsive">
+                            <table class="custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Name</th>
+                                        <th>Class</th>
+                                        <th>Date</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#APP001</td>
+                                        <td>Rohan Das</td>
+                                        <td>Class 5</td>
+                                        <td>Dec 10</td>
+                                        <td><span class="status-badge upcoming">Pending</span></td>
+                                        <td><button class="btn-sm">View</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#APP002</td>
+                                        <td>Sara Khan</td>
+                                        <td>Class 9</td>
+                                        <td>Dec 09</td>
+                                        <td><span class="status-badge completed">Approved</span></td>
+                                        <td><button class="btn-sm">View</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="studentsTab" class="tab-content" style="display: none;">
+                    <h2>Student Management Module</h2>
+                    <p>List of all students will appear here...</p>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="JS/admin.js"></script>
+</body>
+</html>

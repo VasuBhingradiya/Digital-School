@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examinations - Digital School</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"
+                style="text-decoration: none; color: white; display: flex; align-items: center; gap: 10px;">
+                <div class="logo-icon">DS</div>
+                <span>Digital School</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="examination.html" class="active">Exams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>Examination Department</h1>
+        <p>Exam Schedules, Syllabus, and Results</p>
+    </section>
+
+    <section class="container" style="padding: 60px 20px;">
+
+        <h2 class="section-title">Upcoming Exams</h2>
+        <div class="exam-grid">
+            <div class="exam-card">
+                <div class="exam-header">
+                    <h3>Final Term Examination 2025</h3>
+                    <span class="status-badge upcoming">Upcoming</span>
+                </div>
+                <div class="exam-body">
+                    <p><strong>Classes:</strong> 1 to 12</p>
+                    <p><strong>Start Date:</strong> March 15, 2025</p>
+                    <p><strong>Mode:</strong> Offline</p>
+                </div>
+                <div class="exam-footer">
+                    <button class="btn-outline">View Datesheet</button>
+                    <button class="btn-outline">Download Syllabus</button>
+                </div>
+            </div>
+
+            <div class="exam-card">
+                <div class="exam-header">
+                    <h3>Unit Test - II</h3>
+                    <span class="status-badge completed">Completed</span>
+                </div>
+                <div class="exam-body">
+                    <p><strong>Classes:</strong> 6 to 10</p>
+                    <p><strong>Date:</strong> January 10, 2025</p>
+                    <p><strong>Result:</strong> Declared</p>
+                </div>
+                <div class="exam-footer">
+                    <button class="btn-outline">View Result</button>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 60px;">
+            <h2 class="section-title">Class 10 - Final Term Date Sheet</h2>
+            <div class="table-responsive">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Day</th>
+                            <th>Subject</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>15 March 2025</td>
+                            <td>Monday</td>
+                            <td>Mathematics</td>
+                            <td>9:00 AM - 12:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>17 March 2025</td>
+                            <td>Wednesday</td>
+                            <td>Science</td>
+                            <td>9:00 AM - 12:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>19 March 2025</td>
+                            <td>Friday</td>
+                            <td>English</td>
+                            <td>9:00 AM - 12:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>21 March 2025</td>
+                            <td>Monday</td>
+                            <td>Social Studies</td>
+                            <td>9:00 AM - 12:00 PM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2025 Digital School. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="JS/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teachers - Digital School</title>
+    <link rel="stylesheet" href="CSS/style.css">
+
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"
+                style="text-decoration: none; color: white; display: flex; align-items: center; gap: 10px;">
+                <div class="logo-icon">DS</div>
+                <span>Digital School</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="teachers.html" class="active">Teachers</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Our Teachers</h1>
+        <p>Meet our dedicated team of experienced educators committed to student excellence</p>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="search-filter-section">
+        <div class="search-filter-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" class="search-input"
+                    placeholder="🔍 Search teachers by name or subject...">
+            </div>
+            <span class="filter-label">Filter by:</span>
+            <select id="departmentFilter" class="filter-dropdown">
+                <option value="all">All Departments</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Science">Science</option>
+                <option value="Languages">Languages</option>
+                <option value="Social Studies">Social Studies</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Arts">Arts & Sports</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="teachers-section">
+        <!-- Department Stats -->
+        <div class="dept-stats">
+            <div class="dept-stats-container">
+                <div class="dept-stat-card">
+                    <div class="dept-icon">📐</div>
+                    <div class="dept-name">Mathematics</div>
+                    <div class="dept-count">25</div>
+                </div>
+                <div class="dept-stat-card">
+                    <div class="dept-icon">🔬</div>
+                    <div class="dept-name">Science</div>
+                    <div class="dept-count">30</div>
+                </div>
+                <div class="dept-stat-card">
+                    <div class="dept-icon">📚</div>
+                    <div class="dept-name">Languages</div>
+                    <div class="dept-count">28</div>
+                </div>
+                <div class="dept-stat-card">
+                    <div class="dept-icon">🌍</div>
+                    <div class="dept-name">Social Studies</div>
+                    <div class="dept-count">20</div>
+                </div>
+                <div class="dept-stat-card">
+                    <div class="dept-icon">💻</div>
+                    <div class="dept-name">Computer</div>
+                    <div class="dept-count">15</div>
+                </div>
+                <div class="dept-stat-card">
+                    <div class="dept-icon">🎨</div>
+                    <div class="dept-name">Arts & Sports</div>
+                    <div class="dept-count">32</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="teachers-grid" id="teachersGrid">
+            <!-- Teachers will be dynamically loaded here -->
+        </div>
+        <div class="no-results" id="noResults" style="display: none;">
+            No teachers found matching your search criteria.
+        </div>
+    </section>
+
+    <!-- Teacher Profile Modal -->
+    <div class="modal" id="teacherModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="close-modal" onclick="closeModal()">&times;</button>
+                <div class="modal-avatar" id="modalAvatar">👨‍🏫</div>
+                <h2 id="modalName">Teacher Name</h2>
+                <p id="modalSubject">Subject</p>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About Digital School</h3>
+                <p>Leading institution providing quality education since 1990. Committed to nurturing young minds and
+                    building future leaders.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="admin.html">Admin Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>📍 123 Education Street, Ankleshwar, Gujarat</li>
+                    <li>📞 +91 98765 43210</li>
+                    <li>✉️ info@digitalschool.edu</li>
+                    <li>🕒 Mon - Sat: 8:00 AM - 4:00 PM</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Digital School. All Rights Reserved. | Designed for MCA Project</p>
+        </div>
+    </footer>
+
+    <script src="JS/data.js"></script>
+    <script src="JS/main.js"></script>
+    <script src="JS/teachers.js"></script>
+</body>
+</body>
+
+</html>

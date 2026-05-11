@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Timetable - Digital School</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"
+                style="text-decoration: none; color: white; display: flex; align-items: center; gap: 10px;">
+                <div class="logo-icon">DS</div>
+                <span>Digital School</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="timetable.html" class="active">Timetable</a></li>
+                <li><a href="examination.html">Exams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>Weekly Timetable</h1>
+        <p>Check the class schedules and plan your study time effectively</p>
+    </section>
+
+    <section class="container" style="padding: 60px 20px;">
+        <div class="timetable-controls">
+            <label for="classSelect">Select Class:</label>
+            <select id="classSelect" class="form-select">
+                <option value="10">Class 10 - A</option>
+                <option value="9">Class 9 - B</option>
+                <option value="8">Class 8 - A</option>
+            </select>
+            <button class="btn" style="padding: 10px 20px;">Download PDF ⬇️</button>
+        </div>
+
+        <div class="table-responsive">
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Monday</th>
+                        <th>Tuesday</th>
+                        <th>Wednesday</th>
+                        <th>Thursday</th>
+                        <th>Friday</th>
+                        <th>Saturday</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="time-slot">08:00 - 09:00</td>
+                        <td>Maths</td>
+                        <td>Science</td>
+                        <td>English</td>
+                        <td>Maths</td>
+                        <td>Science</td>
+                        <td>P.T.</td>
+                    </tr>
+                    <tr>
+                        <td class="time-slot">09:00 - 10:00</td>
+                        <td>Science</td>
+                        <td>Maths</td>
+                        <td>Social Sci</td>
+                        <td>Science</td>
+                        <td>English</td>
+                        <td>Art</td>
+                    </tr>
+                    <tr>
+                        <td class="time-slot">10:00 - 10:30</td>
+                        <td colspan="6" class="break-slot">BREAK</td>
+                    </tr>
+                    <tr>
+                        <td class="time-slot">10:30 - 11:30</td>
+                        <td>English</td>
+                        <td>Computer</td>
+                        <td>Maths</td>
+                        <td>Social Sci</td>
+                        <td>Hindi</td>
+                        <td>Library</td>
+                    </tr>
+                    <tr>
+                        <td class="time-slot">11:30 - 12:30</td>
+                        <td>Computer</td>
+                        <td>Social Sci</td>
+                        <td>Hindi</td>
+                        <td>Computer</td>
+                        <td>Maths</td>
+                        <td>Club Activity</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2025 Digital School. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="JS/main.js"></script>
+
+</body>
+
+</html>

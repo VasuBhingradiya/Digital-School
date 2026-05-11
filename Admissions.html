@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - Digital School</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"
+                style="text-decoration: none; color: white; display: flex; align-items: center; gap: 10px;">
+                <div class="logo-icon">DS</div>
+                <span>Digital School</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="admissions.html" class="active">Admissions</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Admissions Open</h1>
+        <p>Join Digital School and embark on a journey of excellence and innovation</p>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <h2 class="section-title">Admission Process</h2>
+        <div class="process-steps">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <h3 class="step-title">Submit Application</h3>
+                <p class="step-desc">Fill out the online application form with accurate details</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <h3 class="step-title">Document Verification</h3>
+                <p class="step-desc">Submit required documents for verification</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <h3 class="step-title">Entrance Test</h3>
+                <p class="step-desc">Appear for entrance test (for grades 6 and above)</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">4</div>
+                <h3 class="step-title">Interview</h3>
+                <p class="step-desc">Parent-student interview with school administration</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fee Structure -->
+    <section class="fee-section">
+        <h2 class="section-title">Fee Structure 2025-26</h2>
+        <div class="fee-table-container">
+            <table class="fee-table">
+                <thead>
+                    <tr>
+                        <th>Class</th>
+                        <th>Admission Fee</th>
+                        <th>Annual Tuition</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Class 1 - 5</td>
+                        <td>₹10,000</td>
+                        <td>₹45,000</td>
+                        <td class="fee-amount">₹55,000</td>
+                    </tr>
+                    <tr>
+                        <td>Class 6 - 8</td>
+                        <td>₹12,000</td>
+                        <td>₹55,000</td>
+                        <td class="fee-amount">₹67,000</td>
+                    </tr>
+                    <tr>
+                        <td>Class 9 - 10</td>
+                        <td>₹15,000</td>
+                        <td>₹65,000</td>
+                        <td class="fee-amount">₹80,000</td>
+                    </tr>
+                    <tr>
+                        <td>Class 11 - 12</td>
+                        <td>₹18,000</td>
+                        <td>₹75,000</td>
+                        <td class="fee-amount">₹93,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Eligibility Section -->
+    <section class="eligibility-section">
+        <h2 class="section-title">Eligibility Criteria</h2>
+        <div class="eligibility-grid">
+            <div class="eligibility-card">
+                <div class="eligibility-icon">📝</div>
+                <h3>Documents Required</h3>
+                <ul>
+                    <li>Birth Certificate</li>
+                    <li>Previous School Transfer Certificate</li>
+                    <li>Mark Sheets (Last 2 years)</li>
+                    <li>Aadhar Card Copy</li>
+                    <li>Passport Size Photos (4)</li>
+                </ul>
+            </div>
+            <div class="eligibility-card">
+                <div class="eligibility-icon">🎯</div>
+                <h3>Age Criteria</h3>
+                <ul>
+                    <li>Class 1: 6 years as on 31st March</li>
+                    <li>Class 6: 11 years as on 31st March</li>
+                    <li>Class 9: 14 years as on 31st March</li>
+                    <li>Class 11: 16 years as on 31st March</li>
+                </ul>
+            </div>
+            <div class="eligibility-card">
+                <div class="eligibility-icon">⭐</div>
+                <h3>Academic Requirements</h3>
+                <ul>
+                    <li>Minimum 60% in previous class</li>
+                    <li>Good conduct certificate</li>
+                    <li>Regular attendance record</li>
+                    <li>No disciplinary issues</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="form-section">
+        <div class="form-container">
+            <div class="form-header">
+                <h2>Online Application Form</h2>
+                <p>Fill in the details carefully. All fields marked with <span class="required">*</span> are mandatory
+                </p>
+            </div>
+            <form id="admissionForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>First Name <span class="required">*</span></label>
+                        <input type="text" id="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name <span class="required">*</span></label>
+                        <input type="text" id="lastName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Date of Birth <span class="required">*</span></label>
+                        <input type="date" id="dob" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Gender <span class="required">*</span></label>
+                        <select id="gender" required>
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Class Applying For <span class="required">*</span></label>
+                        <select id="classApplying" required>
+                            <option value="">Select Class</option>
+                            <option value="1">Class 1</option>
+                            <option value="2">Class 2</option>
+                            <option value="3">Class 3</option>
+                            <option value="4">Class 4</option>
+                            <option value="5">Class 5</option>
+                            <option value="6">Class 6</option>
+                            <option value="7">Class 7</option>
+                            <option value="8">Class 8</option>
+                            <option value="9">Class 9</option>
+                            <option value="10">Class 10</option>
+                            <option value="11">Class 11</option>
+                            <option value="12">Class 12</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Blood Group</label>
+                        <select id="bloodGroup">
+                            <option value="">Select Blood Group</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Father's Name <span class="required">*</span></label>
+                        <input type="text" id="fatherName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mother's Name <span class="required">*</span></label>
+                        <input type="text" id="motherName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email <span class="required">*</span></label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" pattern="[0-9]{10}" placeholder="10 digit number" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Address <span class="required">*</span></label>
+                        <textarea id="address" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Previous School</label>
+                        <input type="text" id="prevSchool">
+                    </div>
+                    <div class="form-group">
+                        <label>Previous Class Percentage</label>
+                        <input type="number" id="percentage" min="0" max="100" step="0.01">
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Upload Photo <span class="required">*</span></label>
+                        <div class="file-upload">
+                            <input type="file" id="photo" accept="image/*" required>
+                            <label for="photo" class="file-upload-btn">
+                                📷 Choose Photo (JPG, PNG)
+                            </label>
+                            <div class="file-name" id="photoName">No file chosen</div>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Upload Documents <span class="required">*</span></label>
+                        <div class="file-upload">
+                            <input type="file" id="documents" accept=".pdf,.doc,.docx" required>
+                            <label for="documents" class="file-upload-btn">
+                                📄 Choose Documents (PDF, DOC)
+                            </label>
+                            <div class="file-name" id="documentsName">No file chosen</div>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✅</div>
+            <h2>Application Submitted Successfully!</h2>
+            <p>Thank you for applying to Digital School. Your application has been received and is under review.</p>
+            <div class="application-id" id="applicationId">APP-2025-XXXX</div>
+            <p>We will contact you within 3-5 business days for the next steps.</p>
+            <button class="modal-btn" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About Digital School</h3>
+                <p>Leading institution providing quality education since 1990. Committed to nurturing young minds and
+                    building future leaders.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="admin.html">Admin Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>📍 123 Education Street, Ankleshwar, Gujarat</li>
+                    <li>📞 +91 98765 43210</li>
+                    <li>✉️ info@digitalschool.edu</li>
+                    <li>🕒 Mon - Sat: 8:00 AM - 4:00 PM</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Digital School. All Rights Reserved. | Designed for MCA Project</p>
+        </div>
+    </footer>
+
+    <script src="js/admissions.js"> </script>
+
+</body>
+
+</html>
